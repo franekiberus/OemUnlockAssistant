@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Otwarta neonowa kłódka; całość mieści się w bezpiecznym obszarze 66dp. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- poświata i pałąk -->
+    <path
+        android:pathData="M41,52v-12a13,13 0,0 1,25.5 -3.6"
+        android:strokeColor="#55FF1744"
+        android:strokeWidth="12"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M41,52v-12a13,13 0,0 1,25.5 -3.6"
+        android:strokeColor="#FF1744"
+        android:strokeWidth="6"
+        android:strokeLineCap="round" />
+    <!-- korpus -->
+    <path
+        android:fillColor="#141418"
+        android:pathData="M40,50h28a6,6 0,0 1,6 6v18a6,6 0,0 1,-6 6h-28a6,6 0,0 1,-6 -6v-18a6,6 0,0 1,6 -6z"
+        android:strokeColor="#FF1744"
+        android:strokeWidth="3.5" />
+    <!-- dziurka od klucza -->
+    <path
+        android:fillColor="#18FFFF"
+        android:pathData="M54,58a5,5 0,0 1,2.5 9.3l1.5,7.2h-8l1.5,-7.2a5,5 0,0 1,2.5 -9.3z" />
+</vector>

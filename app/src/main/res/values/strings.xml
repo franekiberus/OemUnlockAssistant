@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OEM Unlock Assistant</string>
+    <string name="title">OEM UNLOCK ASSISTANT</string>
+    <string name="question">Jakiej marki jest Twój telefon?</string>
+    <string name="model_hint">Kod modelu (opcjonalnie), np. SM-S918B</string>
+    <string name="consent_title">Automatyczne wykrywanie</string>
+    <string name="consent_message">Czy aplikacja może odczytać markę, model, wersję Androida, stan bootloadera, baterii i opcji programisty? Dane zostają w telefonie.</string>
+    <string name="consent_yes">Zgadzam się</string>
+    <string name="consent_no">Nie</string>
+    <string name="consent_change">Zmień zgodę na wykrywanie</string>
+    <string name="detected">Wykryto: %1$s · %2$s</string>
+    <string name="detection_off">Wykrywanie wyłączone – wybierz markę ręcznie.</string>
+    <string name="analyze_detected">ANALIZUJ TEN TELEFON</string>
+    <string name="step_reading">Odczyt danych urządzenia i atestacji…</string>
+    <string name="step_no_consent">Bez zgody – pomijam odczyt urządzenia…</string>
+    <string name="step_bootloader">Ocena bootloadera…</string>
+    <string name="step_rules">Dopasowanie zasad producenta…</string>
+    <string name="step_done">Gotowe</string>
+    <string name="percent">%1$d%%</string>
+    <string name="verdict_supported">OBSŁUGIWANE</string>
+    <string name="verdict_conditional">WARUNKOWO</string>
+    <string name="verdict_no">NIEOBSŁUGIWANE</string>
+    <string name="verdict_unknown">NIEPOTWIERDZONE</string>
+    <string name="verdict_unlocked">ODBLOKOWANY</string>
+    <string name="section_alternative">Alternatywa</string>
+    <string name="section_device">To urządzenie</string>
+    <string name="section_toggle">Przełącznik „Zdjęcie blokady OEM”</string>
+    <string name="section_checklist">Przygotowanie</string>
+    <string name="section_method">Metoda</string>
+    <string name="section_components">Oficjalne narzędzia i dokumentacja</string>
+    <string name="section_temp_root">Temp root</string>
+    <string name="section_warnings">Ostrzeżenia</string>
+    <string name="no_device_data">Brak diagnozy: nie ma zgody na wykrywanie albo wybrano inną markę.</string>
+    <string name="answer_available">Widoczny i aktywny</string>
+    <string name="answer_greyed">Wyszarzony</string>
+    <string name="answer_missing">Nie ma go</string>
+    <string name="open_developer">OPCJE PROGRAMISTY</string>
+    <string name="open_about">INFORMACJE O TELEFONIE</string>
+    <string name="tap_to_copy">Stuknij, aby skopiować</string>
+    <string name="copied">Skopiowano</string>
+    <string name="settings_unavailable">Nie można otworzyć ustawień. Najpierw włącz opcje programisty (7× „Numer kompilacji”).</string>
+    <string name="verified_on">Zasady producentów sprawdzone: %1$s. Mogą się zmienić – potwierdź u producenta.</string>
+</resources>
